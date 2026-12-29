@@ -1,0 +1,60 @@
+name: pinlag
+description: Find AI-coding-agent actions referenced at a version covered by a published security advisory
+author: Ahmad Bin Tahir
+branding:
+  icon: anchor
+  color: orange
+
+inputs:
+  paths:
+    description: Files, workflow directories or repository roots, one per line. Default is this repository.
+    default: ""
+  format:
+    description: text, json, sarif or github
+    default: github
+  output:
+    description: Write the report to this file instead of the log
+    default: ""
+  fail-on:
+    description: Comma-separated statuses that fail the step (see README)
+    default: affected,invalid
+  online:
+    description: Set to "true" to refresh advisories and tags from api.github.com
+    default: "false"
+  token:
+    description: Token for the api.github.com requests made when online is "true"
+    default: ${{ github.token }}
+
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env:
+        INPUT_PATHS: ${{ inputs.paths }}
+        INPUT_FORMAT: ${{ inputs.format }}
+        INPUT_OUTPUT: ${{ inputs.output }}
+        INPUT_FAIL_ON: ${{ inputs.fail-on }}
+        INPUT_ONLINE: ${{ inputs.online }}
+        GITHUB_TOKEN: ${{ inputs.online == 'true' && inputs.token || '' }}
+        ACTION_PATH: ${{ github.action_path }}
+      run: |
+        set -euo pipefail
+        # On Windows "python3" can be a stub that only opens the Store, so run it to be sure.
+        python=python3
+        "$python" -c "" 2>/dev/null || python=python
+        lib="$RUNNER_TEMP/pinlag"
+        "$python" -m pip install --quiet --disable-pip-version-check --target "$lib" --upgrade "$ACTION_PATH"
+        args=(--format "$INPUT_FORMAT" --fail-on "$INPUT_FAIL_ON")
+        if [ "$INPUT_ONLINE" = "true" ]; then args+=(--online); fi
+        args+=(--)
+        while IFS= read -r path; do
+          path="${path%$'\r'}"
+          if [ -n "$path" ]; then args+=("$path"); fi
+        done <<< "$INPUT_PATHS"
+        # Added to sys.path in code: PYTHONPATH and -m would also import from the checkout.
+        run='import sys; sys.path.insert(0, sys.argv.pop(1)); from pinlag.cli import main; sys.exit(main())'
+        if [ -n "$INPUT_OUTPUT" ]; then
+          "$python" -I -c "$run" "$lib" "${args[@]}" > "$INPUT_OUTPUT"
+        else
+          "$python" -I -c "$run" "$lib" "${args[@]}"
+        fi

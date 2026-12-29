@@ -1,0 +1,238 @@
+{
+  "retrieved": "2026-12-28",
+  "actions": {
+    "anthropics/claude-code-action": {
+      "advisories": [
+        {
+          "id": "GHSA-8q5r-mmjf-575q",
+          "cve": "CVE-2026-47751",
+          "severity": "medium",
+          "summary": "Malicious MCP Server Configuration in PRs Enables Remote Code Execution and Secret Exfiltration",
+          "range": "< 1.0.74",
+          "patched": "1.0.74",
+          "url": "https://github.com/anthropics/claude-code-action/security/advisories/GHSA-8q5r-mmjf-575q",
+          "in_global_database": true,
+          "published": "2026-05-20"
+        },
+        {
+          "id": "GHSA-3p87-cmgv-85j2",
+          "cve": null,
+          "severity": "high",
+          "summary": "Claude Code Action untrusted content handling: multiple issues",
+          "range": "< 1.0.298",
+          "patched": "1.0.298",
+          "url": "https://github.com/anthropics/claude-code-action/security/advisories/GHSA-3p87-cmgv-85j2",
+          "in_global_database": false,
+          "published": "2026-12-16"
+        }
+      ],
+      "retired_tag_objects": [
+        [
+          "0a2593483e318c6693adcb04af942367df7157f0",
+          "v1",
+          "7145c3e0510bcdbdd29f67cc4a8c1958f1acfa2f"
+        ],
+        [
+          "22891970a71915a0bff651b093e5be2b99f336ba",
+          "v1",
+          "5d0cc745cd0cce4c0e9e0b3511de26c3bc285eb5"
+        ],
+        [
+          "23f1381fe46ee859d335008dbd803e2927d9e827",
+          "v1",
+          "e763fe78de2db7389e04818a00b5ff8ba13d1360"
+        ],
+        [
+          "2fb9ee77a029749082ac35126a09ecd05fe34cf0",
+          "v1",
+          "0ee1beea589a67d33340072691a5d42abec7ae6b"
+        ],
+        [
+          "34b0942753402d021673a5d2e4364e17b264fbaf",
+          "v1",
+          "a017b830c03e23789b11fb69ed571ea61c12e45c"
+        ],
+        [
+          "35037bb980d9bc03f0f74b65b68618b0be46c268",
+          "v1",
+          "f64219702d7454cf29fe32a74104be6ed43dc637"
+        ],
+        [
+          "353cf256821e54f4bc89e4c7246f4c938acfb1cc",
+          "v1",
+          "428971d2ecd6e3a7cb0ee0da2a3a8b33fdb3678d"
+        ],
+        [
+          "496f0537244eccbaa9b0eeff94084c64e1fe6a56",
+          "v1",
+          "c3d45e8e941e1b2ad7b278c57482d9c5bf1f35b3"
+        ],
+        [
+          "4a3947e8ca609a286ab07d4d048d9ec4016798c1",
+          "v1",
+          "24dcd50c0568f0fc9e9211213a4fd2d9eb15c4e0"
+        ],
+        [
+          "51c47629174b5dbca955cf93690fd39c8a41dadf",
+          "v1",
+          "558b1d6cab4085c7753fe402c10bef0fbb92ac7a"
+        ],
+        [
+          "59e5b24f8332f1feda2f9d9a52aaa464b048644e",
+          "v1",
+          "b4d67413279fc18c6e5de930ae307c4f108714eb"
+        ],
+        [
+          "5cffa713554abbe7e8d707a5f0e971de6acd4731",
+          "v1",
+          "1f291e1cfe0f5fc21db2aef19af844591600ade7"
+        ],
+        [
+          "63322d7b2bc79e7b621b89f41b53ceb8e5a5d314",
+          "v1",
+          "939ae9c056ecf8a1a01409ddd1c4eadec5f8c77b"
+        ],
+        [
+          "673eb13aa77026be5c507eda12322c1a58b80f0b",
+          "v1",
+          "3ac52d0da9f8ec9ca7b4dc23bb477e36ef9c77a9"
+        ],
+        [
+          "67805944d388cd9d66742b65ed24fb3d844f0399",
+          "v1",
+          "b433f16b30d54063fd3bab6b12f46f3da00e41b6"
+        ],
+        [
+          "75765e032edab13589ebf77bf3fd4c48701e9be8",
+          "v1",
+          "dcb57747bfceeaa1fa72638cae52295d1d853d4a"
+        ],
+        [
+          "78a7209fd893bd50d1b2b784da9b6f240a66373a",
+          "v1",
+          "a92e7c70a4da9793dc164451d829089dc057a464"
+        ],
+        [
+          "8c08381496931f68f7918d3788c75ec258f2698b",
+          "beta",
+          "ebbd9e9be4686249a2952e1a558bbaba07524380"
+        ],
+        [
+          "9469d113c6afd29550c402740f22d1a97dd1209b",
+          "v1",
+          "26ec041249acb0a944c0a47b6c0c13f05dbc5b44"
+        ],
+        [
+          "987ec34d85571633d5c4b782331b052a56c3fc40",
+          "v1",
+          "7d7d3055f1fdc9a97a040c69ead9ba392fa6326a"
+        ],
+        [
+          "99ca333651aa9a8becc279065fad21c4ef1c4494",
+          "v1",
+          "51ea8ea73a139f2a74ff649e3092c25a904aed7e"
+        ],
+        [
+          "9c41ed18ca8b2b2a17eaef4723d5092ccdebc814",
+          "v1",
+          "239e3a730883eeb5c53db12b0fc9573b3024b126"
+        ],
+        [
+          "a6a5b60a078a0af52612aac63e05e3f95fd4ff64",
+          "v1",
+          "536f2c32a39763739000b0e1ac69ca2647d97ce9"
+        ],
+        [
+          "a73a99cefc6aea0126f858804cd22a7a44e11924",
+          "v1",
+          "9cdae7f0d995e3ba7c33f226087fdf82a59cd520"
+        ],
+        [
+          "b7912aeeb535234e3e9385ff49e8237f689b5f14",
+          "v1",
+          "9c5ddab2e6d17b83ea679153b31f1d5f023cf636"
+        ],
+        [
+          "baa00e1092c6252b7f9eeb21364a432779460b17",
+          "v1",
+          "0f97b95b6536c26e5f6bd90faec370d41695beca"
+        ],
+        [
+          "bf4f0de6fccd1eea7044a5f903fc928aff363134",
+          "v1",
+          "df37d2f0760a4b5683a6e617c9325bc1a36443f6"
+        ],
+        [
+          "c0deb8ed7f234ce70586d54b0685c253f5407f72",
+          "v1",
+          "70a6e5256e9e2366a1ed5c041904a982ba3a328f"
+        ],
+        [
+          "c7c8889b30499b4e46f4c32b892e43cd364bc2fe",
+          "v1",
+          "b47fd721da662d48c5680e154ad16a73ed74d2e0"
+        ],
+        [
+          "c96dd0a84e0232ab86947fca5fe34f1caae8792f",
+          "v1",
+          "be7b93b1907a4abad570368f3c74b6fe3807510b"
+        ],
+        [
+          "d2f5cd942af4451d6bb357bf705afe8cbf50ec59",
+          "v1",
+          "86eb26bf0139bdd75acd15ea5f00f45ee0a284c2"
+        ],
+        [
+          "d44caa1f5268e7643c11e317db4c2ad1e5ea3211",
+          "v1",
+          "fbda2eb1bdc90d319b8d853f5deb53bca199a7c1"
+        ],
+        [
+          "d9a44dc489924665d246f0fd0508d102211be397",
+          "v1",
+          "d75b94d5ad426cb8546e6628b6f5f19b84e5cce1"
+        ],
+        [
+          "e0f2d99545298b87c2f984ab534af3a6534142ae",
+          "v1",
+          "2ff1acb3ee319fa302837dad6e17c2f36c0d98ea"
+        ],
+        [
+          "e69ec4d5e5868930cecb8da7360a51fa9c4de5d6",
+          "v1",
+          "88c168b39e7e64da0286d812b6e9fbebb6708185"
+        ],
+        [
+          "f73695ddb416e135da2e84cf04fbd47bc89beda5",
+          "v1",
+          "1b8ee3b94104046d71fde52ec3557651ad8c0d71"
+        ],
+        [
+          "fb326f7c687fa273d0843a59bbd2ddbc9e481ca1",
+          "v1",
+          "86180fa9e4d311eed10c9cc49854c53dab5d517a"
+        ]
+      ]
+    },
+    "google-github-actions/run-gemini-cli": {
+      "advisories": [
+        {
+          "id": "GHSA-wpqr-6v78-jr5g",
+          "cve": null,
+          "severity": "critical",
+          "summary": "Update to Gemini CLI and run-gemini-cli Trust Model",
+          "range": "< 0.1.22",
+          "patched": "0.1.22",
+          "url": "https://github.com/google-github-actions/run-gemini-cli/security/advisories/GHSA-wpqr-6v78-jr5g",
+          "in_global_database": true,
+          "published": "2026-04-24"
+        }
+      ],
+      "retired_tag_objects": []
+    },
+    "openai/codex-action": {
+      "advisories": [],
+      "retired_tag_objects": []
+    }
+  }
+}

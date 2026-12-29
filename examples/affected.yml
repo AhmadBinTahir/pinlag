@@ -1,0 +1,12 @@
+# Input for the README example and the CI self-test. Not a workflow to copy.
+on: pull_request
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    steps:
+      # The commit of v1.0.297, with a comment that claims the fixed release
+      - uses: anthropics/claude-code-action@a052a3efa871868d76f33efdaf97d0a367b6798d # v1.0.298
+      # Not a commit: the SHA of the annotated tag object of v1.0.200
+      - uses: anthropics/claude-code-action@91782ab1b797c454fa0799730ac05fdc8719dba6 # v1.0.200
+      - uses: anthropics/claude-code-action@beta
+      - uses: anthropics/claude-code-action@v1
